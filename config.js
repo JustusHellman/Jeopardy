@@ -20,6 +20,7 @@
 window.JEOPARDY_FIREBASE_CONFIG = {
   apiKey: "AIzaSyAvy-xoroD16-dteCQ-gElH483EkkkENCU",
   authDomain: "jeopardy-eba2c.firebaseapp.com",
+  databaseURL: "https://jeopardy-eba2c-default-rtdb.europe-west1.firebasedatabase.app/",
   projectId: "jeopardy-eba2c",
   storageBucket: "jeopardy-eba2c.firebasestorage.app",
   messagingSenderId: "288618211681",
