@@ -17,4 +17,11 @@
 //   Your database is protected by the rules in database.rules.json.)
 // ─────────────────────────────────────────────────────────────────────────────
 
-window.JEOPARDY_FIREBASE_CONFIG = null;
+window.JEOPARDY_FIREBASE_CONFIG = {
+  apiKey: "AIzaSyAvy-xoroD16-dteCQ-gElH483EkkkENCU",
+  authDomain: "jeopardy-eba2c.firebaseapp.com",
+  projectId: "jeopardy-eba2c",
+  storageBucket: "jeopardy-eba2c.firebasestorage.app",
+  messagingSenderId: "288618211681",
+  appId: "1:288618211681:web:c0e60d46abf814885cbd20"
+};
