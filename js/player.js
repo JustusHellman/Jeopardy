@@ -184,7 +184,7 @@ async function play(root, code, me, local) {
 
   function renderTeams() {
     const between = ['lobby', 'board'].includes(P.phase);
-    const can = P.teamsMode && between;
+    const can = P.teamsMode && P.phase === 'lobby'; // team choice is locked once the game starts
     const k = between ? JSON.stringify([can, ent(), P.allScores?.map(t => [t.pid, t.name, t.color])]) : 'none';
     keyed(el.teams, k, () => between ? h('div', { class: 'col gap' },
       can && h('div', { class: 'col gap-s' },

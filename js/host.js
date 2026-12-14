@@ -356,7 +356,7 @@ async function hosting(root, game, S) {
             h('div', { class: 'muted' }, 'Room code'), h('div', { class: 'code big' }, S.code),
             h('input', { class: 'copy', readonly: true, value: joinUrl, onclick: e => e.target.select() }),
             h('button', { class: 'btn small', onclick: () => { navigator.clipboard?.writeText(joinUrl).catch(() => {}); toast('Join link copied — paste it in Discord'); } }, '🔗 Copy join link'))),
-        h('h3', S.teamsMode ? 'Teams — players pick a team on their phone (click a name to move them)' : `Players (${S.order.length})`),
+        h('h3', S.teamsMode ? 'Teams — players pick a team on their phone until you start (click a name to move them; after the start, only you can move people)' : `Players (${S.order.length})`),
         people,
         h('button', { class: 'btn gold big', onclick: A.start }, 'Start the game ▶ (Enter)'));
     });

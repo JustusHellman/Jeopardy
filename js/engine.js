@@ -69,8 +69,8 @@ export function upsertMember(S, did, d) {
   if (!m) S.members[did] = { name: (d.name || 'Player').slice(0, 20), team: null, sound: d.sound || null, connected: d.connected !== false };
   else { m.name = (d.name || m.name).slice(0, 20); m.connected = d.connected !== false; if (d.sound) m.sound = d.sound; }
   const mm = S.members[did];
-  // switching team is allowed between clues
-  if (d.team && S.players[d.team] && (!mm.team || ['lobby', 'board'].includes(S.phase))) mm.team = d.team;
+  // Players may pick/switch team themselves only in the lobby. After the game starts, only the host moves people.
+  if (d.team && S.players[d.team] && S.phase === 'lobby') mm.team = d.team;
   if (!mm.team || !S.players[mm.team]) mm.team = smallestTeam(S);
 }
 export function removeMember(S, did) {
